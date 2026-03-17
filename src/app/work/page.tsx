@@ -48,14 +48,22 @@ export default function Work() {
             </p>
           </div>
 
-          <a
-            style={styles.primaryBtn}
-            href="https://cineleague.expo.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View product
-          </a>
+          <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+            <a
+              style={styles.primaryBtn}
+              href="/cineleague"
+            >
+              Partner overview
+            </a>
+            <a
+              style={styles.secondaryBtn}
+              href="https://cineleague.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View product
+            </a>
+          </div>
         </div>
       </section>
 
@@ -145,6 +153,15 @@ const styles: Record<string, React.CSSProperties> = {
     marginTop: 48,
     paddingTop: 18,
     borderTop: "1px solid rgba(255,255,255,0.12)",
+  },
+  secondaryBtn: {
+    padding: "12px 16px",
+    borderRadius: 12,
+    fontWeight: 600,
+    textDecoration: "none",
+    background: "rgba(255,255,255,0.06)",
+    color: "rgba(234,240,255,0.92)",
+    border: "1px solid rgba(255,255,255,0.16)",
   },
   backLink: {
     color: "rgba(234,240,255,0.85)",
