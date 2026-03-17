@@ -45,13 +45,12 @@ export default function CineLeague() {
             <br />
             an Oscar pool.
             <br />
-            <span style={{ color: GOLD }}>We built the app.</span>
+            <span style={{ color: GOLD }}>We turned it into a sport.</span>
           </h1>
           <p style={styles.heroSub}>
-            CineLeague replaces the Google Sheet your coworkers pass around
-            every awards season. Private leagues, live leaderboards, bragging
-            rights with people you actually know — across the Oscars, Emmys,
-            BAFTAs, Golden Globes, and SAGs.
+            Fantasy sports for awards season. Private leagues, live
+            leaderboards, bragging rights across every major ceremony. 513 DAU
+            on our first Oscar night.
           </p>
           <div style={styles.divider} />
           <div style={styles.tagline}>
