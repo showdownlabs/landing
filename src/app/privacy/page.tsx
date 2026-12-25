@@ -137,7 +137,7 @@ export default function Privacy() {
       </ul>
       <p style={styles.p}>
         To exercise any of these rights, contact us at{" "}
-        <a style={styles.link} href="mailto:hello@showdownlabs.com">hello@showdownlabs.com</a>.
+        <a style={styles.link} href="mailto:hello@showdownlabs.net">hello@showdownlabs.net</a>.
         We will respond to your request within 30 days.
       </p>
 
@@ -148,7 +148,7 @@ export default function Privacy() {
         aware that we have collected personal information from a child under 13, we will
         take steps to delete that information promptly. If you believe a child under 13
         has provided us with personal information, please contact us at{" "}
-        <a style={styles.link} href="mailto:hello@showdownlabs.com">hello@showdownlabs.com</a>.
+        <a style={styles.link} href="mailto:hello@showdownlabs.net">hello@showdownlabs.net</a>.
       </p>
 
       <h2 style={styles.h2}>8. Third-Party Links</h2>
@@ -174,7 +174,7 @@ export default function Privacy() {
       <p style={styles.p}>
         Showdown Labs LLC<br />
         Email:{" "}
-        <a style={styles.link} href="mailto:hello@showdownlabs.com">hello@showdownlabs.com</a>
+        <a style={styles.link} href="mailto:hello@showdownlabs.net">hello@showdownlabs.net</a>
       </p>
 
       <p style={styles.copyright}>

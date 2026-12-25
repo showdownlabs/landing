@@ -151,7 +151,7 @@ export default function Terms() {
       <p style={styles.p}>
         Showdown Labs LLC<br />
         Email:{" "}
-        <a style={styles.link} href="mailto:hello@showdownlabs.com">hello@showdownlabs.com</a>
+        <a style={styles.link} href="mailto:hello@showdownlabs.net">hello@showdownlabs.net</a>
       </p>
 
       <p style={styles.copyright}>
