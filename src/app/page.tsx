@@ -10,7 +10,7 @@ export default function Home() {
         </p>
 
         <div style={styles.ctaRow}>
-          <a style={styles.primaryBtn} href="mailto:hello@showdownlabs.com">
+          <a style={styles.primaryBtn} href="mailto:hello@showdownlabs.net">
             Contact us
           </a>
           <a style={styles.secondaryBtn} href="/work">
@@ -52,12 +52,12 @@ export default function Home() {
             <h2 style={{ ...styles.h2, marginBottom: 8 }}>Get in touch</h2>
             <p style={{ ...styles.p, margin: 0 }}>
               Email us at{" "}
-              <a style={styles.link} href="mailto:hello@showdownlabs.com">
-                hello@showdownlabs.com
+              <a style={styles.link} href="mailto:hello@showdownlabs.net">
+                hello@showdownlabs.net
               </a>
             </p>
           </div>
-          <a style={styles.primaryBtn} href="mailto:hello@showdownlabs.com">
+          <a style={styles.primaryBtn} href="mailto:hello@showdownlabs.net">
             Email Showdown Labs
           </a>
         </div>

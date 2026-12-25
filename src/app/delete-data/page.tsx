@@ -47,8 +47,8 @@ export default function DeleteData() {
       <h3 style={styles.h3}>Option 2: Email Support</h3>
       <p style={styles.p}>
         Send an email to{" "}
-        <a style={styles.link} href="mailto:hello@showdownlabs.com?subject=Cine%20League%20Data%20Deletion%20Request">
-          hello@showdownlabs.com
+        <a style={styles.link} href="mailto:hello@showdownlabs.net?subject=Cine%20League%20Data%20Deletion%20Request">
+          hello@showdownlabs.net
         </a>{" "}
         with the subject line "Cine League Data Deletion Request" and include:
       </p>
@@ -77,8 +77,8 @@ export default function DeleteData() {
       <h2 style={styles.h2}>Questions?</h2>
       <p style={styles.p}>
         If you have questions about data deletion or our data practices, contact us at{" "}
-        <a style={styles.link} href="mailto:hello@showdownlabs.com">
-          hello@showdownlabs.com
+        <a style={styles.link} href="mailto:hello@showdownlabs.net">
+          hello@showdownlabs.net
         </a>.
       </p>
 
